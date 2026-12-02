@@ -5,7 +5,7 @@
   "description": "Webshop met Mollie-betalingen, bezorgkosten en e-mails voor Bassma Lunchroom",
   "scripts": {
     "start": "node server.js",
-    "test": "node --test --test-force-exit test/shop.test.js test/hardening.test.js",
+    "test": "node --test --test-force-exit test/shop.test.js test/hardening.test.js test/mollie.test.js",
     "voorbeeld-emails": "node make-preview.js"
   },
   "dependencies": {

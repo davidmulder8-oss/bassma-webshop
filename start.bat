@@ -56,7 +56,7 @@ if not defined NOBROWSER (
 echo  Klaar. De webshop is geopend in je browser: http://localhost:3000
 echo.
 echo  Voor het beheerpaneel ga je naar: http://localhost:3000/beheer
-echo    Gebruikersnaam: eigenaar     Wachtwoord: proefversie2026
+echo    Gebruikersnaam en wachtwoord staan in het bestand: data\proef-inlog.txt
 echo.
 echo  Dit venster mag je sluiten. De twee andere vensters laat je openstaan zolang je de webshop gebruikt.
 echo.

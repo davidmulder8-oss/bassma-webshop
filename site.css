@@ -567,3 +567,19 @@ html{scroll-padding-top:calc(var(--hh) + 56px)}
   .pbuy{flex-direction:row;align-items:center;padding-top:14px}
   .pbuy .add{width:auto}
 }
+/* ===== lopende tekst (privacy) ===== */
+.prose{padding:56px 0 72px}
+.prose .wrap{max-width:780px}
+.prose h2{font-size:24px;margin:36px 0 12px}
+.prose p,.prose li{font-size:16px;line-height:1.7;color:#4a3d38}
+.prose p{margin:0 0 12px}
+.prose ul{padding-left:22px;margin:0 0 12px}
+.prose li{margin-bottom:8px}
+.prose a{color:var(--brown);font-weight:500}
+.prose .note{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;padding:14px 18px}
+.prose table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:8px 0 16px}
+.prose th,.prose td{text-align:left;vertical-align:top;padding:12px 16px;border-bottom:1px solid var(--line);font-size:15px;line-height:1.6}
+.prose th{background:var(--sand);font-weight:600}
+.prose tr:last-child td{border-bottom:0}
+.prose .stamp{color:var(--muted);font-size:14px;margin-top:32px}
+@media(max-width:640px){.prose{padding:40px 0 56px}.prose th,.prose td{padding:10px 12px}}

@@ -1,4 +1,4 @@
-﻿BASSMA LUNCHROOM - WEBSHOP STARTEN (PROEFVERSIE)
+BASSMA LUNCHROOM - WEBSHOP STARTEN (PROEFVERSIE)
 ================================================
 
 Er wordt niets echt betaald en je hoeft geen betaalgegevens in te vullen.
@@ -20,7 +20,7 @@ BESTELLEN UITPROBEREN
 
 BEHEER (VOOR HET RESTAURANT)
 - Ga naar http://localhost:3000/beheer
-- Gebruikersnaam: eigenaar     Wachtwoord: proefversie2026
+- Gebruikersnaam en wachtwoord staan in het bestand data\proef-inlog.txt (in de map van de webshop)
   (Dit is een proefwachtwoord. Voor de echte webshop maak je een eigen wachtwoord aan.)
 - Hier zie je de bestellingen, kun je ze accepteren en markeren, telefonische bestellingen invoeren,
   openingstijden en tijdsloten aanpassen en prijzen wijzigen.
